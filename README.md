@@ -1,4 +1,4 @@
-# Physics-Informed Neural Network (PINN) & Subspace Cognitive EW CCo-Channel Forensics Engine
+# Physics-Informed Neural Network (PINN) & Subspace Cognitive EW Co-Channel Forensics Engine
 
 > **Parseval Energy Conservation, MUSIC Subspace Jammer Excision & Physics-Constrained Neural Emitter Recovery**
 
@@ -16,7 +16,7 @@
 | :---: | :---: |
 | ![Co-channel PSD and MUSIC](plots/01_cochannel_psd_and_music.png) | ![Blind Separation Constellations](plots/02_blind_separation_constellations.png) |
 
-# Physics-Constrained PINN Convergence | Cognitive EW Posteriors (Pre vs Post) |
+| Physics-Constrained PINN Convergence | Cognitive EW Posteriors (Pre vs Post) |
 | :---: | :---: |
 | ![PINN Loss Convergence](plots/03_pinn_physics_convergence.png) | ![Cognitive EW Posteriors](plots/04_cognitive_ew_posteriors.png) |
 

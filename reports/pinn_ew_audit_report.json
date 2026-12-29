@@ -1,0 +1,38 @@
+{
+  "engine": "SRL_PINN_COGNITIVE_EW",
+  "version": "1.0.0",
+  "timestamp_utc": "2026-12-29T14:54:37.879210+00:00",
+  "source": "SYNTHETIC_COCHANNEL_EW_BENCHMARK",
+  "input_unchanged": true,
+  "parseval_audit": {
+    "time_energy": 89077.26397299717,
+    "freq_energy": 89077.26397299719,
+    "relative_error": 1.6336284456130256e-16,
+    "passed": true
+  },
+  "subspace_ew": {
+    "detected_jammer_hz": -219970.703125,
+    "jammer_suppression_db": 5.242405516609948
+  },
+  "pinn_pre_excision": {
+    "predicted_class": "COCHANNEL_MIX",
+    "confidence": 0.9925774373114109
+  },
+  "pinn_post_excision": {
+    "predicted_class": "COCHANNEL_MIX",
+    "confidence": 0.9364315457642078,
+    "entropy_bits": 0.4583011519316238
+  },
+  "plots": {
+    "psd_music": "/tmp/pinn_out/plots/01_cochannel_psd_and_music.png",
+    "constellations": "/tmp/pinn_out/plots/02_blind_separation_constellations.png",
+    "pinn_loss": "/tmp/pinn_out/plots/03_pinn_physics_convergence.png",
+    "posteriors": "/tmp/pinn_out/plots/04_cognitive_ew_posteriors.png"
+  },
+  "scenario_meta": {
+    "num_samples": 16384,
+    "sample_rate_hz": 2000000.0,
+    "snr_db": 18.0,
+    "jsr_db": 6.0
+  }
+}
